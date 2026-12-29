@@ -17,3 +17,4 @@
     - [Python数据结构与算法分析](Problem.Solving.With.Algorithms.And.Data.Structures.Using.Python)
     - [算法入门：用python编程和实践！](Introduction.To.Algorithms.Using.Python)
     - [算法图解](Grokking.Algorithms)
+    - [Python路径规划与决策算法](Path.Planning.And.Decision.Making.Algorithms.Using.Python)

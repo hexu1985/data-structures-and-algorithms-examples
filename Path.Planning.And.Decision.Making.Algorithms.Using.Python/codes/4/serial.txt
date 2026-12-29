@@ -1,0 +1,2 @@
+For 24: Elapsed time: 0.0s
+For 48: Elapsed time: 0.0s
